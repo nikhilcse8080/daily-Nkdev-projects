@@ -18,3 +18,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-11-27 | [Find the commit that broke GST totals with git bisect run](2026/11/2026-11-27.md) |
 | 2026-11-29 | [Fast parts catalog list with FlatList getItemLayout](2026/11/2026-11-29.md) |
 | 2026-11-30 | [Validate GSTIN check digits before saving a customer](2026/11/2026-11-30.md) |
+| 2026-12-01 | [Rate-limit the ERP login endpoint with Nginx](2026/12/2026-12-01.md) |
