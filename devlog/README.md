@@ -19,3 +19,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-11-29 | [Fast parts catalog list with FlatList getItemLayout](2026/11/2026-11-29.md) |
 | 2026-11-30 | [Validate GSTIN check digits before saving a customer](2026/11/2026-11-30.md) |
 | 2026-12-01 | [Rate-limit the ERP login endpoint with Nginx](2026/12/2026-12-01.md) |
+| 2026-12-02 | [Gap-free invoice numbers per financial year in PHP/MySQL](2026/12/2026-12-02.md) |
