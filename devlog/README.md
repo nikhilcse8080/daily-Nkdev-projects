@@ -23,3 +23,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-12-03 | [Upsert a supplier price list CSV into the parts catalog](2026/12/2026-12-03.md) |
 | 2026-12-04 | [Start the ERP app only after MySQL is healthy with Docker Compose](2026/12/2026-12-04.md) |
 | 2026-12-05 | [Invoice amount in words with lakh/crore grouping](2026/12/2026-12-05.md) |
+| 2026-12-06 | [Running stock ledger balance with window functions](2026/12/2026-12-06.md) |
