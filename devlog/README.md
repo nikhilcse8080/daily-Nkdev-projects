@@ -26,3 +26,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-12-06 | [Running stock ledger balance with window functions](2026/12/2026-12-06.md) |
 | 2026-12-07 | [Block .env files and debug calls with a Git pre-commit hook](2026/12/2026-12-07.md) |
 | 2026-12-08 | [Format and parse rupee amounts as integer paise in JavaScript](2026/12/2026-12-08.md) |
+| 2026-12-09 | [Offline invoice queue with AsyncStorage and NetInfo](2026/12/2026-12-09.md) |
