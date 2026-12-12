@@ -29,3 +29,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-12-09 | [Offline invoice queue with AsyncStorage and NetInfo](2026/12/2026-12-09.md) |
 | 2026-12-10 | [Debounced parts search field in Flutter](2026/12/2026-12-10.md) |
 | 2026-12-11 | [On-demand revalidation of parts pages after a price update](2026/12/2026-12-11.md) |
+| 2026-12-12 | [Filter parts by bike model fitment with a safe PDO IN() list](2026/12/2026-12-12.md) |
