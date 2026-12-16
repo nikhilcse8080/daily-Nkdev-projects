@@ -33,3 +33,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-12-13 | [FIFO cost of goods sold for stock issues in Python](2026/12/2026-12-13.md) |
 | 2026-12-14 | [Detect USB barcode scanner input on the billing screen](2026/12/2026-12-14.md) |
 | 2026-12-15 | [Stop overlapping cron runs of the stock sync with flock](2026/12/2026-12-15.md) |
+| 2026-12-16 | [Find when a GST rate changed with git log -S and -G](2026/12/2026-12-16.md) |
