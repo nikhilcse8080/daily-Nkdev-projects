@@ -36,3 +36,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-12-16 | [Find when a GST rate changed with git log -S and -G](2026/12/2026-12-16.md) |
 | 2026-12-17 | [Customer receivables ageing report in MySQL](2026/12/2026-12-17.md) |
 | 2026-12-18 | [Cursor-paginated parts list with FlatList onEndReached](2026/12/2026-12-18.md) |
+| 2026-12-19 | [Rupee price field with a custom TextInputFormatter](2026/12/2026-12-19.md) |
