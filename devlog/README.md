@@ -38,3 +38,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-12-18 | [Cursor-paginated parts list with FlatList onEndReached](2026/12/2026-12-18.md) |
 | 2026-12-19 | [Rupee price field with a custom TextInputFormatter](2026/12/2026-12-19.md) |
 | 2026-12-20 | [HSN-wise GST summary for GSTR-1 in Python](2026/12/2026-12-20.md) |
+| 2026-12-21 | [Stream a large parts CSV export from a Next.js route handler](2026/12/2026-12-21.md) |
