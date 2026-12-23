@@ -40,3 +40,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-12-20 | [HSN-wise GST summary for GSTR-1 in Python](2026/12/2026-12-20.md) |
 | 2026-12-21 | [Stream a large parts CSV export from a Next.js route handler](2026/12/2026-12-21.md) |
 | 2026-12-22 | [Atomic ERP deploys with release folders and a symlink switch](2026/12/2026-12-22.md) |
+| 2026-12-23 | [Stop duplicate invoices from double-tapped Save with an idempotency key](2026/12/2026-12-23.md) |
