@@ -43,3 +43,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-12-23 | [Stop duplicate invoices from double-tapped Save with an idempotency key](2026/12/2026-12-23.md) |
 | 2026-12-24 | [Ship a billing hotfix mid-feature with git worktree](2026/12/2026-12-24.md) |
 | 2026-12-25 | [Top 3 best-selling parts per bike brand with ROW_NUMBER()](2026/12/2026-12-25.md) |
+| 2026-12-26 | [Split GST into CGST/SGST or IGST by place of supply](2026/12/2026-12-26.md) |
