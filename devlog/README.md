@@ -47,3 +47,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-12-27 | [Billing-screen cart with useReducer and integer paise](2026/12/2026-12-27.md) |
 | 2026-12-28 | [Parse a large parts catalog JSON off the UI thread with Isolate.run](2026/12/2026-12-28.md) |
 | 2026-12-29 | [Dynamic sitemap for parts catalog pages with app/sitemap.ts](2026/12/2026-12-29.md) |
+| 2026-12-30 | [Rotate ERP app logs daily with logrotate](2026/12/2026-12-30.md) |
