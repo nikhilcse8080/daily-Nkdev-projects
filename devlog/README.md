@@ -50,3 +50,4 @@ Entries live in `devlog/YYYY/MM/YYYY-MM-DD.md`.
 | 2026-12-30 | [Rotate ERP app logs daily with logrotate](2026/12/2026-12-30.md) |
 | 2026-12-31 | [Fast parts search by name, part number and bike model with MySQL FULLTEXT](2026/12/2026-12-31.md) |
 | 2027-01-01 | [Recover lost billing commits after a bad reset with git reflog](2027/01/2027-01-01.md) |
+| 2027-01-02 | [Reorder-point alerts for fast-moving parts in Python](2027/01/2027-01-02.md) |
